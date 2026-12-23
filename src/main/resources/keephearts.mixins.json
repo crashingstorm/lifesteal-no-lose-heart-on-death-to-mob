@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "keephearts.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["DeathMixin", "TickMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
